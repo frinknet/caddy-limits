@@ -1,0 +1,13 @@
+{
+	admin off
+}
+
+:18099 {
+	limits {
+		hitrate 10r/s 20
+		maxconn 4
+		probeban 5 1m 429
+		bodysize 1m
+	}
+	respond "ok"
+}

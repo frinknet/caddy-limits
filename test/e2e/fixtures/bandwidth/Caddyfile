@@ -1,0 +1,16 @@
+{
+	admin off
+}
+
+:18086 {
+	root * /srv/www
+	handle /__ready {
+		respond "ready"
+	}
+	handle {
+		limits {
+			bandwidth 100k
+		}
+		file_server
+	}
+}

@@ -1,0 +1,15 @@
+{
+	admin off
+}
+
+:18082 {
+	handle /__ready {
+		respond "ready"
+	}
+	handle {
+		limits {
+			probeban 2 30s 403
+		}
+		respond "ok"
+	}
+}

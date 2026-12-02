@@ -1,0 +1,10 @@
+{
+	admin off
+}
+
+:18098 {
+	limits {
+		hitrate
+	}
+	respond "ok"
+}

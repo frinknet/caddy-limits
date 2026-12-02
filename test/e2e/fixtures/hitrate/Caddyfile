@@ -1,0 +1,15 @@
+{
+	admin off
+}
+
+:18081 {
+	handle /__ready {
+		respond "ready"
+	}
+	handle {
+		limits {
+			hitrate 1r/s 1
+		}
+		respond "ok"
+	}
+}

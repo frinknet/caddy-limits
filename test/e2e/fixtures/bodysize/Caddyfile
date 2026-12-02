@@ -1,0 +1,16 @@
+{
+	admin off
+}
+
+:18083 {
+	handle /__ready {
+		respond "ready"
+	}
+	handle {
+		limits {
+			bodysize 8
+		}
+		request_body
+		respond "ok"
+	}
+}

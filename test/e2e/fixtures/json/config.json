@@ -1,0 +1,24 @@
+{
+	"admin": {"disabled": true},
+	"apps": {
+		"http": {
+			"servers": {
+				"srv0": {
+					"listen": [":18085"],
+					"routes": [
+						{
+							"match": [{"path": ["/__ready"]}],
+							"handle": [{"handler": "static_response", "body": "ready"}]
+						},
+						{
+							"handle": [
+								{"handler": "limits", "bodysize": "4"},
+								{"handler": "static_response", "body": "ok"}
+							]
+						}
+					]
+				}
+			}
+		}
+	}
+}

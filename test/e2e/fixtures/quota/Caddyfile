@@ -1,0 +1,15 @@
+{
+	admin off
+}
+
+:18086 {
+	handle /__ready {
+		respond "ready"
+	}
+	handle {
+		limits {
+			quota 3 1m
+		}
+		respond "ok"
+	}
+}
