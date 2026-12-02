@@ -22,7 +22,7 @@ import (
 	"github.com/caddyserver/caddy/v2/modules/caddyhttp"
 	"golang.org/x/time/rate"
 
-	"github.com/frinknet/caddy-plugin-template/pkg/config"
+	"github.com/frinknet/caddy-limits/pkg/config"
 )
 
 func init() {

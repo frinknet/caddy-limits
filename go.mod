@@ -1,4 +1,4 @@
-module github.com/frinknet/caddy-plugin-template
+module github.com/frinknet/caddy-limits
 
 go 1.26.0
 
